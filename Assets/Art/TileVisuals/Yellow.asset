@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a6b396b31d8df4cad2bf3cab8e083b, type: 3}
+  m_Name: Yellow
+  m_EditorClassIdentifier: Assembly-CSharp::LBW.Gameplay.TileVisual
+  kind: 3
+  background: {fileID: -6181986940863837554, guid: 7d45d94ea04e47e4290fb6db5ebf8afa, type: 3}
+  type: 0
+  staticSprite: {fileID: 6358040702757662528, guid: fc68887913b5f3044afa8e4e0d7799b0, type: 3}
+  frames: []
+  fps: 12
+  randomStartFrame: 1

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a6b396b31d8df4cad2bf3cab8e083b, type: 3}
+  m_Name: Stone
+  m_EditorClassIdentifier: Assembly-CSharp::LBW.Gameplay.TileVisual
+  kind: 0
+  background: {fileID: -8021381687981832121, guid: e2a99789cb88511488420a4f36b8beb2, type: 3}
+  type: 1
+  staticSprite: {fileID: 0}
+  frames:
+  - {fileID: 4998483717498234290, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 2825718935212888893, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -5495889993987427714, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 3041069084358283934, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -3275452039891039359, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 3901764528043301212, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 4100263500333820500, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -8789379317222883614, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 5705221271654359383, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 1448483868909552420, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -2542659529096106684, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -1953596049881988573, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -1516814685199094042, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 3481657800847923043, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -5780194874690591463, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 2941853549985719896, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 1652308507979572212, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: 4067371724887082553, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  - {fileID: -5860739393156754027, guid: 2dd81fcd036421e47b313a62e7c99655, type: 3}
+  fps: 12
+  randomStartFrame: 1

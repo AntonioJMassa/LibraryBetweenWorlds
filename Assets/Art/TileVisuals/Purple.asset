@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a6b396b31d8df4cad2bf3cab8e083b, type: 3}
+  m_Name: Purple
+  m_EditorClassIdentifier: Assembly-CSharp::LBW.Gameplay.TileVisual
+  kind: 4
+  background: {fileID: -6181986940863837554, guid: 7d45d94ea04e47e4290fb6db5ebf8afa, type: 3}
+  type: 0
+  staticSprite: {fileID: -8923911374754931897, guid: 9426b54232b13444185dd814f68ccae2, type: 3}
+  frames: []
+  fps: 12
+  randomStartFrame: 1
